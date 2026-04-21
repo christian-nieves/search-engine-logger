@@ -26,7 +26,19 @@ public class SearchEngine {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        log("launch");
 
+        boolean continueLoop = true;
+        while (continueLoop) {
+            System.out.println("Enter a search term(X to exit): ");
+            String userInput = scanner.nextLine();
 
+            if (userInput.equalsIgnoreCase("X")) {
+                log("exit");
+                continueLoop = false;
+            } else {
+                log("search : " + userInput);
+            }
+        }
     }
 }
